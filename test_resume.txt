@@ -1,0 +1,24 @@
+John Doe
+Software Engineer
+
+Education:
+Bachelor of Technology in Computer Science
+XYZ University, 2020
+
+Skills:
+- Python
+- JavaScript
+- React
+- Node.js
+- SQL
+- Git
+
+Experience:
+Software Developer at TechCorp (2020-2023)
+- Developed web applications using React and Node.js
+- Worked with databases and APIs
+- Collaborated with cross-functional teams
+
+Contact:
+john.doe@email.com
++1-234-567-8900
